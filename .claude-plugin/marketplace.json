@@ -1,0 +1,50 @@
+{
+  "name": "requirement-clarifier",
+  "version": "2.0.0",
+  "description": "三模式分诊台：growme（需求澄清）+ change（任务分诊）+ improve（结构优化）。把模糊需求变成可执行方案，公开可装可传播的方法论型 skill 套件。",
+  "author": {
+    "name": "yingzhengzhang06-sys"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/yingzhengzhang06-sys/requirement-clarifier",
+  "repository": "https://github.com/yingzhengzhang06-sys/requirement-clarifier",
+  "keywords": [
+    "skill",
+    "agent-skill",
+    "requirement-clarification",
+    "task-triage",
+    "router",
+    "methodology",
+    "chinese",
+    "cross-runtime"
+  ],
+  "skills": [
+    {
+      "name": "requirement-clarifier",
+      "path": "./SKILL.md",
+      "description": "路由器主入口"
+    },
+    {
+      "name": "growme-mode",
+      "path": "./growme-mode/SKILL.md",
+      "description": "需求澄清子模式"
+    },
+    {
+      "name": "change-mode",
+      "path": "./change-mode/SKILL.md",
+      "description": "任务分诊子模式"
+    },
+    {
+      "name": "improve-mode",
+      "path": "./improve-mode/SKILL.md",
+      "description": "结构优化子模式"
+    }
+  ],
+  "runtimes": [
+    "claude-code",
+    "codex",
+    "opencode",
+    "openclaw",
+    "hermes"
+  ]
+}
